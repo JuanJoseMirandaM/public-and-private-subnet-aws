@@ -1,0 +1,37 @@
+# Archivo de ejemplo de variables para Terraform
+# Copia este archivo como terraform.tfvars y ajusta los valores según tu configuración
+
+# Región de AWS
+aws_region = "us-east-1"
+
+# Nombre del proyecto
+project_name = "aws-lab-network"
+
+# Ambiente
+environment = "dev"
+
+# Configuración de red
+vpc_cidr = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+private_subnet_cidr = "10.0.2.0/24"
+
+# Zonas de disponibilidad
+availability_zones = ["us-east-1a", "us-east-1b"]
+
+# Tipo de instancia
+instance_type = "t2.micro"
+
+# Nombre de la clave SSH
+key_name = "aws-lab-key"
+
+# CIDR blocks permitidos para SSH
+allowed_cidr_blocks = ["0.0.0.0/0"]
+
+# Tags comunes
+tags = {
+  Project     = "AWS Network Architecture Lab"
+  Environment = "dev"
+  ManagedBy   = "Terraform"
+  Owner       = "Student"
+  Course      = "Cloud Computing"
+}

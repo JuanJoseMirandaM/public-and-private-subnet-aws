@@ -1,0 +1,30 @@
+# Archivos de Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform/
+.terraform.lock.hcl
+tfplan
+*.tfplan
+
+# Archivos de claves SSH
+*.pem
+*.key
+
+# Archivos de logs
+*.log
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de backup
+*.bak
+*.backup
